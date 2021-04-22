@@ -33,18 +33,18 @@
  Hetero Helpline : 18001034696;  WhatsApp : 9320985814; 
   covidfor@heterohealthcare.com Hetero Healthcare (Mumbai) 
 ##### Priorities
-- Mr Yogesh Patil -9322067716 yogeshpatile@heterohealthcare.com 
-- Mr Pathik Shah -9769727771
-- Mr Vaibhav Khairnar -9272372811 
-- Mr Bose 9347341757 bose@heterohealthcare.com 
-- Mr Vijay Thorat 9820748050 
-- Mr Shastri 9820528432 
-- Mr Shenoy-93231 43036 
+- Mr Yogesh Patil - **9322067716 **yogeshpatile@heterohealthcare.com 
+- Mr Pathik Shah - **9769727771**
+- Mr Vaibhav Khairnar - **9272372811 **
+- Mr Bose - **9347341757 **bose@heterohealthcare.com 
+- Mr Vijay Thorat - **9820748050 **
+- Mr Shastri - **9820528432 **
+- Mr Shenoy - **9323143036 **
 Hetero International & Cipla 
-- Mr Pankaj Thakur: +91 8433946055 
-- Mr Bhavesh Shah: +91 9821044912 
-- Mr Rudra: +91 9833809177 
-- Mr Subhadeep Sinha: +91 9393922434 . 
+- Mr Pankaj Thakur - **8433946055 **
+- Mr Bhavesh Shah - **9821044912 **
+- Mr Rudra - **9833809177 **
+- Mr Subhadeep Sinha - **9393922434 **
 
 ### Nashik Bed Enquiry 
 - Vision Hospital - Dr.Sagar Vyavahare - **9922434320**
