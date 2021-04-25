@@ -3,13 +3,15 @@
 >- All Data collected here is based on forwards I have recieved. 
 >- This data is limited to Nashik city
 
+### Volunteer groups active:
 ---
+1.
 [Project Mass for Masses](https://forms.gle/Y5FxytFyicGHMxzU6)
 ---
 A Google form for those interested in volunteering, under guidance of Dr. D.L.Karad. 
 ~ Saee Kawale, Project Coordinator,MASS
-
 ---
+2.
 *आपण गरजू आणि कोविड-१९ पॉझिटीव्ह असाल आणि आपल्या **जेवणाची सोय** करण्यासाठी मार्ग शोधत असाल तर-*
 इप्टा नाशिक च्या खाली दिलेल्या क्रमांकांवर संपर्क साधून आम्हाला कळवा.
 आमचे स्वयंसेवक आपली जुजबी माहिती घेऊन (नाव, हॉस्पिटल/कोविड सेंटर/होम क्वारंटाईन इत्यादी) आपले रजिस्ट्रेशन करतील व आपल्यापर्यंत मोफत जेवण पोचवतील.
