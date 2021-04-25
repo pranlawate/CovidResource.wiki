@@ -1,6 +1,6 @@
 
 > **Note:**
-> - All Data collected here is based on forwards I have recieved. (Most of it is traced back to @awwfool)
+>- All Data collected here is based on forwards I have recieved. 
 >- This data is limited to Nashik city
 
 ---
