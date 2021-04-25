@@ -23,6 +23,15 @@ A Google form for those interested in volunteering, under guidance of Dr. D.L.Ka
 **स्वयंसेवेसाठी संपर्क: 7972284404**
 
 ---
+### Medicine shops:
+|     Name                             | Contact number | Verified                           | Address                                         | 
+|------------------------------|----------------|------------------------------------|-------------------------------------------------|
+| SHRI SWAMI SAMARTH AGENCIES  | **9371544000** | Verified on: 23 Apr 2021, 08:20 PM |3, Janaki Plaza, Gole Colony, NASHIK,422002      |
+| M/S. Jalaram Agencies        | **9970950482** | Verified on: 23 Apr 2021, 03:15 PM |4&5, Chemist Bhawan, Gole Colony, Nashik,422002  |
+| KUNAL MEDICAL AGENCIES       | **09822610865/0255** | Verified on: 23 Apr 2021, 03:07 PM |MOTIKAMAL TOWERS, SHOP NO -1-4NEAR ST.STAND,SINNER,422103  |
+---
+
+
 ### Blood Banks:
 |     Name                             | Contact number  |
 |--------------------------------------|-----------------|
