@@ -23,12 +23,12 @@ A Google form for those interested in volunteering, under guidance of Dr. D.L.Ka
 **स्वयंसेवेसाठी संपर्क: 7972284404**
 
 ---
-
+### Blood Banks:
+|     Name                             | Contact number  |
+|--------------------------------------|-----------------|
+| Apran                                | **9822324340**  |
 
 >## N/A ~ (11:40/ Apr 25)
-`### Blood Banks:`
-`|     Name                             | Contact number  |`
-`|--------------------------------------|-----------------|`
 `|Samanta Blood bank(Indira Nagar)      |**7947259443**   |`
 `|Arpan Blood Bank(Ravivar Karanja)     |**7947113299**   |`
 `|Janakalyan Blood Bank(Gangapur Road)  |**7947113797**   |`
@@ -48,7 +48,12 @@ A Google form for those interested in volunteering, under guidance of Dr. D.L.Ka
 `|Seva Blood Bank(Nashik H.O.)          |**7947124155**   |`
 `|Dhanwantari Multi(Pimpalgaon Baswant) |**7947124698**   |`
 
+### Blood Banks(PLASMA):
+|     Name                             | Contact number  |
+|--------------------------------------|-----------------|
+| Apran                                | **9423071279**  |
 
+---
 #### Remdesivir injections contact(N/A) :
 >- **Note**: The destribution of Remdesivir is being handled only through collector's office as per  April 23,2022
 >- **Note**: Cipla is currently giving injections directly to hospitals where patient is admitted to avoid black marketing. 
