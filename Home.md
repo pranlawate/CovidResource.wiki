@@ -36,7 +36,9 @@ A Google form for those interested in volunteering, under guidance of Dr. D.L.Ka
 |     Name                             | Contact number  |
 |--------------------------------------|-----------------|
 | Apran                                | **9822324340**  |
-
+| Janakalyan (Milind Joshi)            | **7709618833**  |
+>## Note:-All are requested to bring one donor if possible as you go to any of the blood banks to ensure the resources are maintained
+---
 >## N/A ~ (11:40/ Apr 25)
 `|Samanta Blood bank(Indira Nagar)      |**7947259443**   |`
 `|Arpan Blood Bank(Ravivar Karanja)     |**7947113299**   |`
