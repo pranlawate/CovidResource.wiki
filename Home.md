@@ -34,7 +34,7 @@ A Google form for those interested in volunteering, under guidance of Dr. D.L.Ka
 ---
 
 
-### Blood Banks:
+### Verified Blood Banks:
 |     Name                        | Contact number  | |
 |---------------------------------|-----------------|-|
 |Arpan Blood Bank                 | **9822324340**  | 102/103, Athavale Chembers 1st Floor, Tilak Rd,opp. Gavkari Press Office, Nashik, Maharashtra 422001 |
