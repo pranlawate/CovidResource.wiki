@@ -35,13 +35,21 @@ A Google form for those interested in volunteering, under guidance of Dr. D.L.Ka
 
 
 ### Blood Banks:
-|     Name                             | Contact number  |
-|--------------------------------------|-----------------|
-| Apran                                | **9822324340**  |
-| Janakalyan (Milind Joshi)            | **7709618833**  |
+|     Name                        | Contact number  | |
+|---------------------------------|-----------------|-|
+|Arpan Blood Bank                 | **9822324340**  | 102/103, Athavale Chembers 1st Floor, Tilak Rd,opp. Gavkari Press Office, Nashik, Maharashtra 422001 |
+|Jankalyan Blood Bank             | **02532573493** | 3, Gangapur Rd, Shree Nagar, Nashik,Maharashtra 422013|
+|Samta Blood Bank                 | **9975997862**  | $1-$3, National Highway 3 Service Road, Govind Nagar, Nashik, Maharashtra 422009 |
+|Nashik Blood Bank{Chandak Circle)| **02532232996** | Ishwar Krupa, Chandak Cir, near G Shopee, Tidke Colony, Nashik, Maharashtra 422002 |
+|LEELAVATI CARE                   |                 | College Rd, Ramdas Colony, Nashik, Maharashtra 422005|
+|Cantonment General Hospital      | **02532491377** | Pathardi-Vadner Dumala Rd, opposite DENA BANK, Deolali Camp, Nashik, Maharashtra 422401|
+|Sanjivani Blood Bank             | **02532411888** | Pujya Sri Sri Ravishankar Marg, Tagore Nagar,Nashik, Maharashtra 422214 | 
+|The Santajee Educational And Medical Foundation Trust - Jeevan Blood Bank||Mumbai Naka, Renuka Nagar, Nashik,Maharashtra 422002|
+|Upasani Blood Bank|2532574867|
+
 >## Note:-All are requested to bring one donor if possible as you go to any of the blood banks to ensure the resources are maintained
 ---
->## N/A ~ (11:40/ Apr 25)
+>## Verified as N/A ~ (11:40/ Apr 25)
 `|Samanta Blood bank(Indira Nagar)      |**7947259443**   |`
 `|Arpan Blood Bank(Ravivar Karanja)     |**7947113299**   |`
 `|Janakalyan Blood Bank(Gangapur Road)  |**7947113797**   |`
