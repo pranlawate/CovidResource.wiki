@@ -7,6 +7,8 @@
 			or
 		b) at least 14 days prior to donation and two negative real time PCR test for COVID-19 from nasopharyngeal swab, collected 24 hours apart.
 	3. You are between 18-60 yêars old
+	4. Anti-bodies count of 3 or more is required at the time of donation and 15 days gap after previous plasma donation, if done before.
+	5. You have recovered from COVID-19 *before* getting vaccinated.
 - You **CanNot** donate plasma if:
 	1. Your weight is less than 50 kg
 	2. Females who have given birth (Non-nulliiparous)
@@ -16,6 +18,13 @@
 	7. You are a Cancer Survivor
 	8. You have chronic kidney/heart/lung or liver disease.
 >- Those who are elligible per above description will go for the following process:
+#### General Guidelines 
+- Donation of plasma does not result in any kind of loss of strength nor causes any harm to your body. It also does not result into any building up on fatigue. You can carry on your regular schedule of work post plasma donation. Only thing to avoid post plasma donation is stressful exercise, heavy lifting etc that too only on the day of donation.
+- You need to eat adequate food and drink good amount of water before donation.
+- Plasma donation process takes anywhere between 30 to 40 minutes. The process involves taking out your blood and passing it through an advanced machine where plasma component is separated. After extraction of plasma, rest of the blood is returned to your body.
+- It is observed that anti-bodies remain in your body till 3/4 months after recovery from COVID-19. But there are also examples of donors becoming eligible for  plasma donation even after 6 months of recovery. Hence its better to get yourself tested for anti-bodies. Anti-bodies test can be done at any lab and costs in the range ₹500-₹750. This test is done free of cost in case of voluntary donation.
+- If you have recovered from COVID-19 and afterwards take the vaccination, you can still donate plasma after 1 month from the vaccination date. 
+
 #### Screening of eligible donor 
 1. Donor will be screened, followed by brief physical examination. 
 2. Donors not fit to donate blood based on the history and examination will be deferred and excluded from plasma donor pool for a time period specified by country regulation. 
@@ -28,7 +37,7 @@ d. Screening for syphilis and malaria by serology. Negative donors will be inclu
 e. Total serum protein. Donors with total serum protein > 6gm/dl will be accepted.
 f. Donor shall have IgG antibodies present in serum.
 >- In addition, donor eligibility criteria for whole blood donation will be followed in accordance to the Drugs & Cosmetics Act 1940 and rules 1945 therein (as amended till March 2020)
->- Nashik has 2 major Plasma banks at present one is Arpan blood bank and other one is Janakalyan blood bank.
+>- Nashik has 2 major Plasma banks at present one is Arpan blood bank and other one is Janakalyan blood bank. 
 
 ---
 ### Clinical Guidelines for management of Adult Covid-19 Patients
