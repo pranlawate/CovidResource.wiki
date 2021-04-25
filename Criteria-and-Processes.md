@@ -33,11 +33,15 @@ f. Donor shall have IgG antibodies present in serum.
 ---
 ### Clinical Guidelines for management of Adult Covid-19 Patients
 ---
-```mermaid
-graph TD;
-  id[Covide-19 Patient]--> id1[Mild disease];
-  id[Covide-19 Patient]-->id2[Moderate disease];
-  id[Covide-19 Patient]-->id3[Severe disease];
+```
+                   ┌─────────────────┐
+                   |Covide-19 Patient|  
+                   └─────────────────┘                  
+		/ 	    |	        \
+	       /	    |	         \ 
+  ┌────────────┐    ┌────────────────┐    ┌──────────────┐
+  |Mild Disease|    |Moderate Disease|    |Severe Disease|
+  └────────────┘    └────────────────┘    └──────────────┘
 ```
 ## Mild disease
 
