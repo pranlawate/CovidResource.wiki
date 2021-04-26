@@ -25,10 +25,11 @@ A Google form for those interested in volunteering, under guidance of Dr. D.L.Ka
 **स्वयंसेवेसाठी संपर्क: 7972284404**
 
 ---
-### Ambulance
+### Ambulance and shuttle services
 |      Name                         |  Contact                  | Facilities            |
 |-----------------------------------|---------------------------|-----------------------|
 | Sewa Ambulance(Pawan/Raju Ahire)  | **9284352691/8623960404** | AC , Oxygen , Ice BOx |
+| Vishal Kharinar-Free Auto Rikshaw | **8686131111**            | Free transport for COVID-19 Patients|
 ---
 ### Oxygen Concentrator(Verified on Apr 26):
 |      Name        |  Contact       | Oxygen equipments(cylinder/BIPAP/concentrator)   | Available Qty |
