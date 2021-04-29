@@ -181,7 +181,7 @@ A Google form for those interested in volunteering, under guidance of Dr. D.L.Ka
 - Dr. Sachin Mutha - **9860439439** 
 - Nikhil Medicos - **982201238** 
 - Bharat Pagare - **09422252148** 
-- Pinnacle Oxygen - **08605127354*
+- Pinnacle Oxygen - **08605127354**
 
 ### Nashik COVID-19 Helpline 
 - National Call Centre - 9821188189 
