@@ -25,6 +25,10 @@ A Google form for those interested in volunteering, under guidance of Dr. D.L.Ka
 **स्वयंसेवेसाठी संपर्क: 7972284404**
 
 ---
+### RTPCR test at home:
+Kiran Ahire : 9975921429
+Note: Mr Kiran Ahire visits your home to collect blood samples if you have home quarantined people.
+---
 ### Ambulance and shuttle services
 |      Name                         |  Contact                  | Facilities            |
 |-----------------------------------|---------------------------|-----------------------|
